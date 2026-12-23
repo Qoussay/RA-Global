@@ -106,7 +106,7 @@
 	<!-- divider  -->
 	<hr class="border-neutral lg:my-6 my-4" />
 	<!-- credits  -->
-	<p class="text-xs sm:text-sm lg:text-base">© 2024 Rezgani Akkari Global. All rights reserved.</p>
+	<p class="text-xs sm:text-sm lg:text-base">© {new Date().getFullYear()} Rezgani Akkari Global. All rights reserved.</p>
 </footer>
 
 <style>
